@@ -1,0 +1,11 @@
+Welcome to the chrononaut wiki!
+
+Sammy Chrononaut consists of several Django applications of note.
+* [flashcard Flashcard application which uses a DSL to generate random flashcard problems]
+* [map Draws maps (well, currently it just supports one, but will support multiple maps for multiple time periods)]
+* [travel Uses flashcards to navigate to adventures]
+* [combat Uses flashcards to defeat the vile Anachroninjas]
+* [adventure Controls which adventures a user has unlocked and can complete]
+* Others to be added
+
+
